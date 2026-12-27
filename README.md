@@ -59,10 +59,10 @@ Using the custom map DLC files on your Xbox 360 will require **[Sunrise3](https:
 
 Found a bug? Please [open an issue](../../issues) and include:
 
-- the build you were using (version or release date),
+- the build you were using (version or release date, I.e P_Beta_Legacy1226c),
 - what you expected to happen and what happened instead,
 - the steps to reproduce it,
-- a screenshot or log, if you have one.
+- a screenshot, report log, if you have one.
 
 Please **don't** attach game files, maps, or tags to issues.
 
@@ -85,6 +85,7 @@ H3XEK would not exist without the Halo modding community. Special thanks to:
 - **[XboxChaos](https://github.com/XboxChaos)** — the community behind Assembly and years of Blam engine research.
 - **[Lord Zedd](https://github.com/Lord-Zedd)** — for his tools, research, and help!
 - **[CraftyCodie](https://github.com/craftycodie)** — for his help and research!
+- **[grimdoomer](https://github.com/grimdoomer)** — for [Prometheus](https://github.com/grimdoomer/Prometheus-Alpha), inspiration for this project. 
 - **Everyone in the Halo modding community** — the people who document file formats, write tools, answer questions, and test built maps. Thank you.
 
 ## Discord
