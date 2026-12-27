@@ -33,6 +33,8 @@ H3XEK has been my passion project for a long time. I've worked on the research a
 
 Only recently have I used AI assistance to speed development up, to prepare for the perceived demand for custom content for all the decompiled Halo 3 Xbox 360 projects. AI helped with bulk changes and testing, faster than I can do myself. Nor do I plan on continuing using AI for significant development. 
 
+Custom content authoring to be done using MCC mods tools, such as making the map. This project will eventually incorporate direct content authoring.
+
 ## Included tools
 
 - **BLAMcon** - Xbox 360 DLC container maker, diet XLAST
