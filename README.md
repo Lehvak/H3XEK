@@ -72,6 +72,9 @@ Please **don't** attach game files, maps, or tags to issues.
 - Shader template conversion issues. Especially with custom shader templates, like PBR.
 - Sound conversion still under development.
 - Decompiled tags not fully tooling-level..
+- Fully converted `.scenario` fail to open in SapienXenon
+    -  I recommend renaming the converted  `.scenario` and using ToolXenon to generate a fresh `.scenario` from the converted `.scenario_structure_bsp` and `.scenario_lightmap`
+    -  Then use GuerillaXenon to copy blocks over from the mcc converted `.scenario` into Toolxenon's generated one.
 
 ## Acknowledgments
 
